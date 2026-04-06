@@ -40,7 +40,7 @@ open index.html
 
 ## 🌐 Live Demo
 
-👉 [View Live](https://your-username.github.io/linux-cheatsheet)
+👉 [View Live](https://emnayon.github.io/linux-commands-cheatsheet/)
 
 ## 🛠️ Built With
 
